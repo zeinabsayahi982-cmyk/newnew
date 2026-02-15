@@ -44,7 +44,8 @@ elif menu == "Reveal Text":
             st.success('massege extracte successfully')
             st.code(hide_msg)
 
-        else:
-            st.error("picture not found")
+        # else:
+            # st.error("picture not found")
+            
 
 
